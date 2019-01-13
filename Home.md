@@ -13,8 +13,8 @@ A shift is Morning/Afternoon/Night. -> This isto enable the team to set the shif
 
 A Place has a limit of person from that team to be allocated for each shift.
 
-Each person may choose the days, shift that they can work. 
-> As Example: The _Person A_ has gym all Thursdays Morning, so in Thursdays Morning it will be impossible for _Person A_ to be working.
+Each person may choose the days, shift that they can work. As Example:
+>  The _Person A_ has gym all Thursdays Morning, so in Thursdays Morning it will be impossible for _Person A_ to be working.
 
 **Soft Constraints:**
 
